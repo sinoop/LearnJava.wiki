@@ -1,4 +1,4 @@
-1. Linear Data Structures
+## Linear Data Structures
    1. Static 
      * Arrays
    2. Dynamic
@@ -9,7 +9,7 @@
        * Doubly Linked List 
        * Circular Linked List 
    
-2. None Linear Data Structures
+## Non Linear Data Structures
    1. Hierarchical Data Structures 
        * Tree
          * Binary Tree
