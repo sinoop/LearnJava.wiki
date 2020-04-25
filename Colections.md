@@ -1,13 +1,13 @@
 ## Linear Data Structures
    1. Static 
-     * Arrays
+       * Arrays
    2. Dynamic
-     * Queue
-     * Stack
-     * Linked List 
-       * Singly Linked List 
-       * Doubly Linked List 
-       * Circular Linked List 
+       * Queue
+       * Stack
+       * Linked List 
+         * Singly Linked List 
+         * Doubly Linked List 
+         * Circular Linked List 
    
 ## Non Linear Data Structures
    1. Hierarchical Data Structures 
