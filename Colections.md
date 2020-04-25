@@ -11,8 +11,8 @@
    
 ## Non Linear Data Structures
 1. Tree
-         * Binary Tree
-         * Binary Search Tree
-         * Binary Heap
-         * Heap
+  * Binary Tree
+  * Binary Search Tree
+  * Binary Heap
+  * Heap
 2. Graph
