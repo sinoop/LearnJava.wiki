@@ -10,10 +10,9 @@
          * Circular Linked List 
    
 ## Non Linear Data Structures
-   1. Hierarchical Data Structures 
-       * Tree
+1. Tree
          * Binary Tree
          * Binary Search Tree
          * Binary Heap
          * Heap
-   2. Graph
+2. Graph
