@@ -15,8 +15,13 @@
     * Binary Search Tree
     * Binary Heap
     * Heap
-2. Graph
-
+2. Graph   
+3. Map 
+    * TreeMap
+    * HashMap
+       * Concurrent HashMap
+       * HashTable
+4. Set 
 
 
 ![](https://theassyrianblog.files.wordpress.com/2016/05/ds.png)
