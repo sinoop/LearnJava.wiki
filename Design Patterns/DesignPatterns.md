@@ -11,13 +11,18 @@ Advantage of design pattern:
 
 
 ## Creator Design Pattern
-- provides way to create objects while hiding the creation logic, ather than instantiating objects directly using new operator. This gives program more flexibility in deciding which objects need to be created for a given use case.
+- Describe ways to create object(s) rather than using new keyword
 
-    - Factory Design Pattern 
-    https://www.javatpoint.com/factory-method-design-pattern
-   
-    - Singletom Design Pattern
+1. Factory Design Pattern : https://www.javatpoint.com/factory-method-design-pattern 
+* Hides the class constructor
+* parent class is responsible to delegate the correct object creation to its subclass with the provided data
+* Type of the object created is decided at runtime 
+Example : Database connector class which returns Oracle or SQL server based on the situation 
  
+2. Singleton Design Pattern
+* ensures that only one object of a particular class is ever created. All further references to objects of the singleton class refer to the same underlying instance.
+3. Abstract Factory
+* The abstract factory pattern is used to provide a client with a set of related or dependent objects. The “family” of objects created by the factory are determined at run-time.
  
  ## Beha 
  
